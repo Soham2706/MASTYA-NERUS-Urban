@@ -1,0 +1,41 @@
+cat >> .gitignore <<'EOF'
+
+# HAWCC internal database
+.mongo/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated files
+data/*.csv
+models/*.pkl
+models/*.joblib
+*.log
+*_test_report.xml
+
+# Frontend
+node_modules/
+dist/
+EOF

@@ -1,0 +1,163 @@
+{
+    "network_id": "MATSYA-BLG-001",
+    "network_name": "Belagavi Prototype Drainage Network",
+    "version": "1.0.0",
+    "description": "Synthetic drainage network for MATSYA simulation and intelligence testing",
+    "city": "Belagavi",
+    "state": "Karnataka",
+    "country": "India",
+    "network_type": "directed",
+    "is_simulated": true,
+    "units": {
+        "water_level": "cm",
+        "elevation": "cm",
+        "rainfall": "mm/h",
+        "reporting_interval": "seconds"
+    },
+    "nodes": [
+        {
+            "station_id": "BLG-S01",
+            "name": "Upstream Station 01",
+            "latitude": 15.8497,
+            "longitude": 74.4977,
+            "ward": "Demo Ward",
+            "station_type": "upstream",
+            "capacity_cm": 150.0,
+            "elevation_cm": 0.0,
+            "warning_level_cm": 105.0,
+            "critical_level_cm": 135.0,
+            "reporting_interval_sec": 10,
+            "active": true
+        },
+        {
+            "station_id": "BLG-S02",
+            "name": "Upstream Station 02",
+            "latitude": 15.8510,
+            "longitude": 74.4990,
+            "ward": "Demo Ward",
+            "station_type": "upstream",
+            "capacity_cm": 150.0,
+            "elevation_cm": 0.0,
+            "warning_level_cm": 105.0,
+            "critical_level_cm": 135.0,
+            "reporting_interval_sec": 10,
+            "active": true
+        },
+        {
+            "station_id": "BLG-S03",
+            "name": "Central Junction Station",
+            "latitude": 15.8475,
+            "longitude": 74.5005,
+            "ward": "Demo Ward",
+            "station_type": "junction",
+            "capacity_cm": 150.0,
+            "elevation_cm": 0.0,
+            "warning_level_cm": 105.0,
+            "critical_level_cm": 135.0,
+            "reporting_interval_sec": 10,
+            "active": true
+        },
+        {
+            "station_id": "BLG-S04",
+            "name": "Downstream Distribution Station",
+            "latitude": 15.8450,
+            "longitude": 74.5020,
+            "ward": "Demo Ward",
+            "station_type": "distribution",
+            "capacity_cm": 150.0,
+            "elevation_cm": 0.0,
+            "warning_level_cm": 105.0,
+            "critical_level_cm": 135.0,
+            "reporting_interval_sec": 10,
+            "active": true
+        },
+        {
+            "station_id": "BLG-S05",
+            "name": "Drainage Outlet Station 01",
+            "latitude": 15.8425,
+            "longitude": 74.5035,
+            "ward": "Demo Ward",
+            "station_type": "outlet",
+            "capacity_cm": 150.0,
+            "elevation_cm": 0.0,
+            "warning_level_cm": 105.0,
+            "critical_level_cm": 135.0,
+            "reporting_interval_sec": 10,
+            "active": true
+        },
+        {
+            "station_id": "BLG-S06",
+            "name": "Drainage Outlet Station 02",
+            "latitude": 15.8435,
+            "longitude": 74.5050,
+            "ward": "Demo Ward",
+            "station_type": "outlet",
+            "capacity_cm": 150.0,
+            "elevation_cm": 0.0,
+            "warning_level_cm": 105.0,
+            "critical_level_cm": 135.0,
+            "reporting_interval_sec": 10,
+            "active": true
+        }
+    ],
+    "edges": [
+        {
+            "segment_id": "D01",
+            "name": "Upstream Channel 01",
+            "source": "BLG-S01",
+            "target": "BLG-S03",
+            "channel_type": "open_drain",
+            "normal_difference_cm": 0.0,
+            "threshold_cm": 30.0
+        },
+        {
+            "segment_id": "D02",
+            "name": "Upstream Channel 02",
+            "source": "BLG-S02",
+            "target": "BLG-S03",
+            "channel_type": "open_drain",
+            "normal_difference_cm": 0.0,
+            "threshold_cm": 30.0
+        },
+        {
+            "segment_id": "D03",
+            "name": "Central Drainage Channel",
+            "source": "BLG-S03",
+            "target": "BLG-S04",
+            "channel_type": "open_drain",
+            "normal_difference_cm": 0.0,
+            "threshold_cm": 30.0
+        },
+        {
+            "segment_id": "D04",
+            "name": "Outlet Channel 01",
+            "source": "BLG-S04",
+            "target": "BLG-S05",
+            "channel_type": "open_drain",
+            "normal_difference_cm": 0.0,
+            "threshold_cm": 30.0
+        },
+        {
+            "segment_id": "D05",
+            "name": "Outlet Channel 02",
+            "source": "BLG-S04",
+            "target": "BLG-S06",
+            "channel_type": "open_drain",
+            "normal_difference_cm": 0.0,
+            "threshold_cm": 30.0
+        }
+    ],
+    "metadata": {
+        "total_stations": 6,
+        "total_segments": 5,
+        "topology_type": "directed_acyclic_graph",
+        "default_capacity_cm": 150.0,
+        "default_reporting_interval_sec": 10,
+        "default_blockage_threshold_cm": 30.0,
+        "default_recovery_threshold_cm": 90.0,
+        "primary_simulation_blockage_segment": "D03",
+        "coordinate_source": "illustrative",
+        "elevation_source": "synthetic_common_datum",
+        "field_validated": false
+    }
+}
